@@ -1,0 +1,8 @@
+# Private working notes: account handles, collection IDs, doc links, local paths
+docs/instagram-skills-handoff.md
+
+# Build output and unapproved drafts
+skill-zips/
+skill-drafts/
+
+.DS_Store
